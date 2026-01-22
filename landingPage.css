@@ -1,0 +1,198 @@
+/* MAIN CONTAINER */
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 40px;
+    background: #f6fbff;
+    gap: 40px;
+}
+
+/* LEFT SECTION */
+.left-content {
+    width: 50%;
+}
+
+.trusted-badge {
+    display: inline-flex;
+    align-items: center;
+    background: #e6f8f5;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #1a7e71;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #0f1a2a;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: #03bafc;
+}
+
+.subtext {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #556070;
+    line-height: 1.6;
+}
+
+/* BUTTONS ------------------------ */
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    transition: all 0.3s ease;
+}
+
+/* Primary Button */
+.btn-primary {
+    background: linear-gradient(to right, #00b4d8, #0077ff);
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    box-shadow: 0 10px 20px rgba(0, 134, 255, 0.25);
+}
+
+/* Hover animation */
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0, 134, 255, 0.4);
+    background: linear-gradient(to right, #03c5ff, #0a84ff);
+}
+
+/* Secondary Button */
+.btn-secondary {
+    background: white;
+    border: 1px solid #d0d9e1;
+    padding: 14px 28px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+}
+
+/* Hover effect */
+.btn-secondary:hover {
+    background: #eef5ff;
+    transform: translateY(-3px);
+    border-color: #b7ccff;
+}
+
+.btn-primary .icon,
+.btn-secondary .icon {
+    margin-right: 10px;
+}
+
+/* RIGHT CARD ------------------------ */
+.right-card {
+    width: 45%;
+    display: flex;
+    justify-content: center;
+}
+
+.quick-card {
+    width: 380px;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0px 20px 50px rgba(0, 90, 255, 0.15);
+    border: 1px solid #e3e6eb;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* Card Hover Animation */
+.quick-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 30px 60px rgba(0, 80, 255, 0.25);
+}
+
+/* Header */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* Heart hover */
+.fav-icon {
+    font-size: 20px;
+    color: #ff5a5a;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.fav-icon:hover {
+    transform: scale(1.2);
+}
+
+/* Card options */
+.card-row {
+    background: #f8fbff;
+    padding: 16px 20px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #394b59;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.card-row:hover {
+    background: #ebf5ff;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 120, 255, 0.12);
+}
+
+.arrow {
+    font-size: 18px;
+    color: #6b7a89;
+    transition: transform 0.3s ease;
+}
+
+/* Arrow slide animation */
+.card-row:hover .arrow {
+    transform: translateX(4px);
+}
+
+/* Book now button */
+.btn-book-now {
+    width: 100%;
+    margin-top: 10px;
+    padding: 16px 0;
+    background: linear-gradient(to right, #00b4d8, #0066ff);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.35s ease;
+    font-weight: 600;
+}
+
+/* Hover animation */
+.btn-book-now:hover {
+    background: linear-gradient(to right, #03c5ff, #0a84ff);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(0, 92, 255, 0.35);
+}

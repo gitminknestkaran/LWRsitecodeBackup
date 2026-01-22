@@ -1,0 +1,23 @@
+<template>
+    <lightning-card title="User Profile" icon-name="standard:user">
+        <template if:true={user}>
+            <div class="slds-p-around_medium">
+                <p><strong>Name:</strong> {user.Name}</p>
+                <p><strong>Email:</strong> {user.Email}</p>
+                <p><strong>Phone:</strong> {user.Phone}</p>
+                <p><strong>Title:</strong> {user.Title}</p>
+                <p><strong>Username:</strong> {user.Username}</p>
+                <p><strong>Profile:</strong> {user.Profile.Name}</p>
+                <hr class="slds-m-vertical_small" />
+                <p><strong>Can Create Patient__c?</strong> {canCreatePatient}</p>
+                <p><em>{debugInfo}</em></p>
+            </div>
+        </template>
+
+        <template if:true={error}>
+            <div class="slds-p-around_medium slds-text-color_error">
+                Error loading user details: {error}
+            </div>
+        </template>
+    </lightning-card>
+</template>

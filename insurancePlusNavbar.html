@@ -1,0 +1,34 @@
+<template>
+    <header class="nav-container">
+        <div class="nav-inner">
+
+            <!-- Logo -->
+            <div class="logo" onclick={navigateHome}>
+                🛡 <span>Insurance Plus</span>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-links">
+                <a class={homeClass} data-url="home" onclick={navigate}>Home</a>
+                <a class={productsClass} data-url="products" onclick={navigate}>Insurance Products</a>
+                <a class={claimsClass} data-url="claims" onclick={navigate}>Claims Guide</a>
+                <a class={supportClass} data-url="support" onclick={navigate}>Support & Contact</a>
+            </nav>
+
+            <!-- Hamburger -->
+            <div class="hamburger" onclick={toggleMenu}>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div if:true={isMenuOpen} class="mobile-menu">
+            <a class={homeClass} data-url="home" onclick={navigate}>Home</a>
+            <a class={productsClass} data-url="products" onclick={navigate}>Insurance Products</a>
+            <a class={claimsClass} data-url="claims" onclick={navigate}>Claims Guide</a>
+            <a class={supportClass} data-url="support" onclick={navigate}>Support & Contact</a>
+        </div>
+    </header>
+</template>

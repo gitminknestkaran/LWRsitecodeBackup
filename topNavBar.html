@@ -1,0 +1,29 @@
+<template>
+    <header class="nav-wrap">
+        <div class="nav-inner container">
+            <div class="logo" role="banner">
+                <span class="brand">Healthcare+</span>
+            </div>
+
+            <nav class="nav-links" role="navigation">
+                <a href="#" data-target="home" class={homeClass} onclick={handleNavClick}>Home</a>
+                <a href="#" data-target="about" class={aboutClass} onclick={handleNavClick}>About</a>
+                <a href="#" data-target="services" class={servicesClass} onclick={handleNavClick}>Services</a>
+                <a href="#" data-target="doctors" class={doctorsClass} onclick={handleNavClick}>Doctors</a>
+                <a href="#" data-target="contact" class={contactClass} onclick={handleNavClick}>Contact</a>
+            </nav>
+
+            <button class="hamburger" title="Menu" onclick={toggleMobileMenu}>
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <div class={mobileMenuClass}>
+            <a href="#" data-target="home" onclick={handleNavClick}>Home</a>
+            <a href="#" data-target="about" onclick={handleNavClick}>About</a>
+            <a href="#" data-target="services" onclick={handleNavClick}>Services</a>
+            <a href="#" data-target="doctors" onclick={handleNavClick}>Doctors</a>
+            <a href="#" data-target="contact" onclick={handleNavClick}>Contact</a>
+        </div>
+    </header>
+</template>

@@ -1,0 +1,83 @@
+<template>
+    <section class="products-container">
+
+        <!-- ================= HEALTH PLANS ================= -->
+        <h2 class="section-title">Health Insurance Plans</h2>
+
+        <div class="grid">
+            <template for:each={healthPlans} for:item="plan">
+                <div key={plan.id} class="plan-card">
+
+                    <!-- Header -->
+                    <div class="plan-header">
+                        <div class="icon">{plan.icon}</div>
+                        <div>
+                            <h3>{plan.title}</h3>
+                            <p>{plan.subtitle}</p>
+                        </div>
+                    </div>
+
+                    <!-- Quote Details -->
+                    <template if:true={plan.showQuote}>
+                        <ul class="features">
+                            <template for:each={plan.features} for:item="feature">
+                                <li key={feature}>{feature}</li>
+                            </template>
+                        </ul>
+                    </template>
+
+                    <!-- Actions -->
+                    <div class="actions">
+                        <button class="primary">View Details</button>
+                        <button
+                            class="secondary"
+                            data-id={plan.id}
+                            onclick={toggleHealthQuote}>
+                            {plan.quoteLabel}
+                        </button>
+                    </div>
+                </div>
+            </template>
+        </div>
+
+        <!-- ================= LIFE PLANS ================= -->
+        <h2 class="section-title">Life Insurance Plans</h2>
+
+        <div class="grid">
+            <template for:each={lifePlans} for:item="plan">
+                <div key={plan.id} class="plan-card">
+
+                    <!-- Header -->
+                    <div class="plan-header">
+                        <div class="icon">{plan.icon}</div>
+                        <div>
+                            <h3>{plan.title}</h3>
+                            <p>{plan.subtitle}</p>
+                        </div>
+                    </div>
+
+                    <!-- Quote Details -->
+                    <template if:true={plan.showQuote}>
+                        <ul class="features">
+                            <template for:each={plan.features} for:item="feature">
+                                <li key={feature}>{feature}</li>
+                            </template>
+                        </ul>
+                    </template>
+
+                    <!-- Actions -->
+                    <div class="actions">
+                        <button class="primary">View Details</button>
+                        <button
+                            class="secondary"
+                            data-id={plan.id}
+                            onclick={toggleLifeQuote}>
+                            {plan.quoteLabel}
+                        </button>
+                    </div>
+                </div>
+            </template>
+        </div>
+
+    </section>
+</template>

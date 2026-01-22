@@ -1,0 +1,53 @@
+<template>
+    <section class="departments">
+        <div class="header">
+            <h2>Our <span>Departments</span></h2>
+            <p>
+                Comprehensive medical care across multiple specialties with
+                state-of-the-art facilities and expert healthcare professionals
+            </p>
+        </div>
+
+        <div class="departments-grid">
+            <template for:each={departments} for:item="dept">
+                <div key={dept.id} class="department-card">
+                    <div class="card-top">
+                        <div class="icon-bg">
+                            <lightning-icon icon-name={dept.icon} size="large"
+                                alternative-text={dept.name}></lightning-icon>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <h3>{dept.name}</h3>
+                        <p>{dept.description}</p>
+                        <div class="info">
+                            <div>
+                                <strong>Facilities</strong>
+                                <p>{dept.facilities}</p>
+                            </div>
+                            <div>
+                                <strong>Availability</strong>
+                                <p>{dept.availability}</p>
+                            </div>
+                        </div>
+                        <div class="buttons">
+                            <lightning-button variant="brand" label="View Doctors"></lightning-button>
+                            <lightning-button variant="neutral" label="Book Now"></lightning-button>
+                        </div>
+                    </div>
+                </div>
+            </template>
+        </div>
+
+        <div class="help-section">
+            <h3>Need Help Choosing a Department?</h3>
+            <p>
+                Our healthcare coordinators are available to help you find the right specialist for your needs.
+            </p>
+            <div class="help-actions">
+                <lightning-button variant="brand" label="Contact Us"></lightning-button>
+                <lightning-button variant="neutral" label="Book Appointment"></lightning-button>
+            </div>
+        </div>
+    </section>
+</template>

@@ -1,0 +1,173 @@
+/* General Section Styling */
+.departments {
+    padding: 4rem 2rem;
+    background: linear-gradient(180deg, #f9fbff 0%, #f0f8ff 100%);
+    text-align: center;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #0a1d4d;
+    margin-bottom: 0.5rem;
+    animation: fadeInDown 1s ease;
+}
+
+.header h2 span {
+    color: #007bff;
+}
+
+.header p {
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+/* Grid Layout */
+.departments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 2rem;
+    justify-content: center;
+}
+
+/* Department Card */
+.department-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+    cursor: pointer;
+    transform: translateY(0);
+    position: relative;
+}
+
+.department-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0, 123, 255, 0.2);
+}
+
+.card-top {
+    background: linear-gradient(135deg, #00aaff, #0055ff);
+    padding: 2rem 0;
+    border-bottom-left-radius: 50% 20%;
+    border-bottom-right-radius: 50% 20%;
+    animation: fadeIn 1s ease;
+}
+
+.icon-bg {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    padding: 1rem;
+    transition: background 0.3s ease;
+}
+
+.department-card:hover .icon-bg {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* Card Content */
+.card-body {
+    padding: 1.5rem;
+    text-align: left;
+}
+
+.card-body h3 {
+    font-size: 1.3rem;
+    color: #0a1d4d;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.card-body p {
+    color: #555;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+/* Facilities & Availability Info */
+.info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.info strong {
+    display: block;
+    color: #0a1d4d;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+/* Help Section */
+.help-section {
+    background: linear-gradient(90deg, #e6f8ff, #f8fbff);
+    padding: 3rem 1rem;
+    border-radius: 15px;
+    margin-top: 3rem;
+    animation: fadeInUp 1s ease;
+}
+
+.help-section h3 {
+    font-size: 1.6rem;
+    color: #0a1d4d;
+    margin-bottom: 0.5rem;
+}
+
+.help-section p {
+    color: #555;
+    max-width: 700px;
+    margin: 0 auto 1rem;
+}
+
+.help-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-body {
+        text-align: center;
+    }
+    .info {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    .buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}

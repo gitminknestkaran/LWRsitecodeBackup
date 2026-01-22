@@ -1,0 +1,21 @@
+<template>
+    <div class="user-menu">
+        <button class="menu-button" onclick={toggleMenu}>
+            <img src={avatarUrl} class="avatar" alt="User Avatar" />
+            <span class="username">{userName}</span>
+
+            <!-- Arrow with dynamic rotation -->
+            <span class={arrowClasses}>▼</span>
+        </button>
+
+        <template if:true={menuOpen}>
+            <div class="menu-panel">
+                <a class="menu-item" href="/">Home</a>
+                <a class="menu-item" href="/profile">My Profile</a>
+                <a class="menu-item" href="/settings">My Settings</a>
+                <a class="menu-item" href="/support">Contact Support</a>
+                <a class="menu-item" href="/secur/logout.jsp">Logout</a>
+            </div>
+        </template>
+    </div>
+</template>
